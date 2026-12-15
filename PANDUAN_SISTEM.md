@@ -103,4 +103,4 @@ Fitur ini ditujukan bagi pengembang atau Dosen Pembimbing untuk melihat secara t
 ---
 
 ## 3. Penutup
-Dengan menggabungkan Deteksi Visual (*Computer Vision*), Kecerdasan Pemetaan (*OSRM Routing*), dan Sistem Pakar (Perhitungan SPK Manual Bina Marga), aplikasi ini telah siap digunakan sebagai instrumen standar untuk mentransformasi cara inspeksi jalan raya tradisional menjadi inspeksi berbasis kecerdasan buatan (*AI-Powered Inspection*).
+Dengan menggabungkan Deteksi Visual (*Computer Vision*), Kecerdasan Pemetaan (*OSRM Routing*), dan Sistem Pakar (Perhitungan SPK Manual Bina Marga), aplikasi ini merupakan purwarupa (proof of concept) yang dikembangkan selama magang. Hasil deteksi dan skor SPK masih bersifat pendukung dan perlu diverifikasi oleh petugas sebelum dijadikan dasar keputusan penanganan.
