@@ -1,0 +1,11 @@
+dataset/
+_backup_*/
+venv/
+.venv/
+runs/
+*.pt
+data_aduan.csv
+__pycache__/
+*.pyc
+.env
+laporan_magang/audit_yolo_world/
