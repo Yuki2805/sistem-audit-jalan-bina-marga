@@ -9,6 +9,9 @@ Purwarupa (proof of concept) yang dikembangkan selama magang di Dinas Pekerjaan 
 - Sistem pendukung keputusan (skor 0-100, prioritas P1-P6) berbasis aturan.
 - Dashboard Streamlit dengan peta Folium dan modul aduan masyarakat.
 
+## Video demo
+https://drive.google.com/drive/folders/1dQ6xLLC_W5pHQluaXm2CCd2UXGqkPA_h?usp=sharing
+
 ## Struktur
 - `app/main.py`: aplikasi Streamlit.
 - `src/`: modul deteksi, ekstraksi lokasi, SPK, augmentasi, dan pelatihan.
@@ -29,3 +32,4 @@ Hasil masih berupa purwarupa. Pada validasi lokal (26 citra, 42 instance), mAP50
 
 ## Penulis
 Rabbani Yuki Arfiansyach, S1 Sains Data, Universitas Negeri Surabaya.
+Frendy Zahril Ramadhani, S1 Sains Data, Universitas Negeri Surabaya.
